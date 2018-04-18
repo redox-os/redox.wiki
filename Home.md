@@ -24,5 +24,5 @@ See https://www.redox-os.org
 * [Getting Started with Redox](https://github.com/redox-os/redox/wiki/Getting-Started)
 * [Setup Using Docker](https://github.com/redox-os/redox/wiki/Docker-Setup)
 
-Please make sure you use the **latest nightly** of `rustc` before building (for more troubleshooting, see ["Help! Redox won't compile!"](#compile-help)).
+Please make sure you use the **latest nightly** of `rustc` before building (for more troubleshooting, see ["Help! Redox won't compile!"](https://github.com/redox-os/redox/wiki/Troubleshooting)).
 
