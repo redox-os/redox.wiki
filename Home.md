@@ -12,7 +12,7 @@
 Redox OS is an operating system with a microkernel design that aims to be secure, usable, and free. Redox is 
 implemented in Rust because of Rust's focus on safety and performance.
 
-Redox is not just a kernel, it's a full-featured Operating System, providing packages (memory allocator, file system, display manager, core utilities, etc.) that together make up a functional and convenient operating system. You can loosely think of it as the GNU or BSD ecosystem, but in a memory safe language and with modern technology. See this [list](https://github.com/redox-os/redox#ecosystem) for overview of the ecosystem.
+Redox is not just a kernel, it's a full-featured Operating System, providing packages (memory allocator, file system, display manager, core utilities, etc.) that together make up a functional and convenient operating system. You can loosely think of it as the GNU or BSD ecosystem, but in a memory safe language and with modern technology. See this [list](https://github.com/redox-os/redox/wiki/Ecosystem) for overview of the ecosystem.
 
 See https://www.redox-os.org
 
