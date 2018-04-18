@@ -17,15 +17,12 @@ Redox is not just a kernel, it's a full-featured Operating System, providing pac
 See https://www.redox-os.org
 
 ### Contents
-TODO
-* What it looks like
-*    Ecosystem
-*    Help! Redox won't compile
-*    Contributing to Redox
-*    Cloning, Building and running
-*    Quick Setup
-*    Manual Setup
-*    Setup Using Docker
+* [Screenshots](https://github.com/redox-os/redox/wiki/Screenshots)
+* [Ecosystem](https://github.com/redox-os/redox/wiki/Ecosystem)
+* [Help! Redox won't compile](https://github.com/redox-os/redox/wiki/Troubleshooting)
+* [Contributing to Redox](https://github.com/redox-os/redox/wiki/Contributing)
+* [Getting Started with Redox](https://github.com/redox-os/redox/wiki/Getting-Started)
+* [Setup Using Docker](https://github.com/redox-os/redox/wiki/Docker-Setup)
 
 Please make sure you use the **latest nightly** of `rustc` before building (for more troubleshooting, see ["Help! Redox won't compile!"](#compile-help)).
 
